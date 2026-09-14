@@ -10237,3 +10237,5 @@
 2026-09-14T07:51:55.473633Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/jay/.config/herdr/session.json workspaces=2
 2026-09-14T07:52:02.156596Z  INFO herdr::pane: agent changed pane=58 previous_agent=Some(Omp) agent=None pgid=Some(55776)
 2026-09-14T07:52:06.857952Z  INFO herdr::logging: session saved event="persist.save" subsystem="persist" outcome="ok" path=/Users/jay/.config/herdr/session.json workspaces=2
+2026-09-14T07:58:22.415183Z  INFO herdr::logging: api request received event="api.request.start" subsystem="api" outcome="started" request_id="cli:notification:show" method="notification.show" changes_ui=true
+2026-09-14T07:58:22.415262Z  INFO herdr::logging: api request completed event="api.request.complete" subsystem="api" outcome="ok" request_id="cli:notification:show" method="notification.show"

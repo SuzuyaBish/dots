@@ -2,7 +2,7 @@ modelRoles:
   default: anthropic/claude-opus-5:max
 symbolPreset: nerd
 theme:
-  dark: dark-rose-pine
+  dark: black metal
 setupVersion: 2
 defaultThinkingLevel: max
 hideThinkingBlock: true
@@ -79,3 +79,4 @@ todo:
   reminders: false
 recap:
   enabled: false
+steeringMode: one-at-a-time

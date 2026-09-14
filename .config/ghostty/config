@@ -9,7 +9,7 @@ window-theme = auto
 macos-titlebar-style = hidden
 macos-window-shadow = true
 
-font-family = "Hack Nerd Font Mono"
+font-family = "SFMono Nerd Font"
 font-size = 15
 font-style = Medium
 font-style-bold = Bold
@@ -19,8 +19,33 @@ adjust-cell-height = 30%
 adjust-underline-position = 2
 adjust-underline-thickness = 50%
 
+window-padding-x = 16
+window-padding-y = 12
 background-opacity = 0.80
-background-blur = 50
+background-blur = 100
+
+palette = 0=#000000
+palette = 1=#486e6f
+palette = 2=#dd9999
+palette = 3=#a06666
+palette = 4=#888888
+palette = 5=#999999
+palette = 6=#aaaaaa
+palette = 7=#c1c1c1
+palette = 8=#404040
+palette = 9=#486e6f
+palette = 10=#dd9999
+palette = 11=#a06666
+palette = 12=#888888
+palette = 13=#999999
+palette = 14=#aaaaaa
+palette = 15=#c1c1c1
+background = #000000
+foreground = #c1c1c1
+cursor-color = #c1c1c1
+cursor-text = #8e8e8e
+selection-background = #c1c1c1
+selection-foreground = #000000
 
 cursor-style = block
 cursor-style-blink = true

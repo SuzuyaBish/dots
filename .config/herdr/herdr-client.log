@@ -127,3 +127,11 @@
 2026-09-10T06:55:47.361036Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=1876
 2026-09-10T06:55:47.361134Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
 2026-09-10T06:55:47.613901Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-11T19:31:07.920985Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=1876
+2026-09-14T06:31:21.431677Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=8139
+2026-09-14T06:31:21.431899Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
+2026-09-14T06:31:21.503280Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-14T07:34:16.438794Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=8139
+2026-09-14T07:34:21.083905Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=57169
+2026-09-14T07:34:21.083967Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
+2026-09-14T07:34:21.285574Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0

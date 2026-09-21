@@ -1,60 +1,17 @@
 modelRoles:
-  default: anthropic/claude-opus-5:max
+  default: deepseek/deepseek-flash:max
 symbolPreset: nerd
 theme:
-  dark: black metal
+  dark: dark-catppuccin
 setupVersion: 2
-defaultThinkingLevel: max
+defaultThinkingLevel: xhigh
 hideThinkingBlock: true
-bash:
-  patterns:
-    - match: "*sh -c*git *"
-      approval: deny
-    - match: "*commit*.sh*"
-      approval: deny
-    - match: "*push*.sh*"
-      approval: deny
-    - match: "*--no-verify*"
-      approval: deny
-    - match: "*git push --force*"
-      approval: deny
-    - match: "*git push -f*"
-      approval: deny
-    - match: "*git reset --hard*"
-      approval: deny
-    - match: "*git filter-branch*"
-      approval: deny
-    - match: "*git commit*"
-      approval: prompt
-    - match: "*git push*"
-      approval: prompt
-    - match: "*git rebase*"
-      approval: prompt
-    - match: "*git merge*"
-      approval: prompt
-    - match: "*git cherry-pick*"
-      approval: prompt
-    - match: "*git revert*"
-      approval: prompt
-    - match: "*git reset*"
-      approval: prompt
-    - match: "*git restore*"
-      approval: prompt
-    - match: "*git branch -D*"
-      approval: prompt
-    - match: "*git stash*"
-      approval: prompt
-    - match: "*git tag*"
-      approval: prompt
-    - match: "*gh pr create*"
-      approval: prompt
-    - match: "*gh pr merge*"
-      approval: prompt
 composer:
   shape: pi
+  tokenRate: false
 statusLine:
   preset: default
-  transparent: false
+  transparent: true
   separator: powerline-thin
   compactThinkingLevel: false
   sessionAccent: false
@@ -62,6 +19,7 @@ display:
   shimmer: classic
   smoothStreaming: true
   showTokenUsage: false
+  hideToolActivity: false
 read:
   renderMarkdown: true
 compaction:
@@ -77,7 +35,19 @@ skills:
     - /Users/jay/Documents/personal/code/skills
 todo:
   reminders: false
+  enabled: false
 recap:
   enabled: false
 steeringMode: one-at-a-time
-
+completion:
+  notify: "off"
+tui:
+  hyperlinks: "off"
+ask:
+  notify: "off"
+error:
+  notify: "off"
+debug:
+  enabled: false
+lsp:
+  enabled: false

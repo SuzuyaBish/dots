@@ -135,3 +135,32 @@
 2026-09-14T07:34:21.083905Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=57169
 2026-09-14T07:34:21.083967Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
 2026-09-14T07:34:21.285574Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-14T14:00:40.702122Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=57169
+2026-09-15T06:33:20.810737Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=3277
+2026-09-15T06:33:20.810845Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
+2026-09-15T06:33:21.062012Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-15T18:59:17.042361Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=3277
+2026-09-16T06:02:34.503205Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=30843
+2026-09-16T06:02:34.503314Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
+2026-09-16T06:02:34.505592Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.0
+2026-09-16T18:46:22.422567Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=30843
+2026-09-17T06:57:26.803615Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=46277
+2026-09-17T06:57:26.803753Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
+2026-09-17T06:57:27.049088Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.1
+2026-09-17T18:57:23.999640Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=46277
+2026-09-17T20:58:21.163354Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=44111
+2026-09-17T20:58:21.163667Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
+2026-09-17T20:58:21.382955Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.1
+2026-09-17T21:05:58.671318Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=44111
+2026-09-18T06:16:11.525134Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=8532
+2026-09-18T06:16:11.525232Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
+2026-09-18T06:16:11.731125Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.1
+2026-09-19T21:05:50.670571Z  INFO herdr::client: client terminal unavailable; detaching err=Inappropriate ioctl for device (os error 25)
+2026-09-19T21:05:50.671408Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=8532
+2026-09-20T10:53:05.397452Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=28275
+2026-09-20T10:53:05.397581Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
+2026-09-20T10:53:05.600003Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.1
+2026-09-20T14:25:13.779579Z  INFO herdr::logging: herdr exiting event="app.shutdown" subsystem="client" outcome="completed" pid=28275
+2026-09-21T06:09:46.183906Z  INFO herdr::logging: herdr starting event="app.startup" subsystem="client" outcome="started" pid=51680
+2026-09-21T06:09:46.184012Z  INFO herdr::client: connecting to server path=/Users/jay/.config/herdr/herdr-client.sock
+2026-09-21T06:09:46.388015Z  INFO herdr::client::handshake: endpoint handshake succeeded generation=1 server_version=0.9.1

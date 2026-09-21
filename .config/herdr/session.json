@@ -2,15 +2,14 @@
   "version": 3,
   "workspaces": [
     {
-      "id": "w17",
+      "id": "w2E",
       "custom_name": null,
-      "identity_cwd": "/Users/jay/Documents/work/Roboteur-Next",
+      "identity_cwd": "/Users/jay/Documents/personal/code/firstmate",
       "public_pane_numbers": {
-        "31": 7,
-        "18": 5,
-        "58": 14
+        "35": 11,
+        "3": 1
       },
-      "next_public_pane_number": 15,
+      "next_public_pane_number": 12,
       "public_tab_numbers": [
         1,
         11
@@ -20,78 +19,30 @@
         {
           "custom_name": null,
           "layout": {
-            "Split": {
-              "direction": "Horizontal",
-              "ratio": 0.5,
-              "first": {
-                "Pane": 18
-              },
-              "second": {
-                "Pane": 31
-              }
-            }
+            "Pane": 3
           },
           "panes": {
-            "31": {
-              "cwd": "/Users/jay/Documents/work/Roboteur-Next"
-            },
-            "18": {
-              "cwd": "/Users/jay/Documents/work/Roboteur-Next",
-              "agent_session": {
-                "source": "herdr:omp",
-                "agent": "omp",
-                "kind": "path",
-                "value": "/Users/jay/.omp/agent/sessions/-Documents-work-Roboteur-Next/2026-09-14T07-11-36-433Z_01a09ec1-cdf1-70b7-a450-32af705fc6da.jsonl"
-              }
-            }
-          },
-          "zoomed": false,
-          "focused": 18,
-          "root_pane": 18
-        },
-        {
-          "custom_name": null,
-          "layout": {
-            "Pane": 58
-          },
-          "panes": {
-            "58": {
-              "cwd": "/Users/jay"
-            }
-          },
-          "zoomed": false,
-          "focused": 58,
-          "root_pane": 58
-        }
-      ],
-      "active_tab": 1
-    },
-    {
-      "id": "w1F",
-      "custom_name": null,
-      "identity_cwd": "/Users/jay/Documents/personal/code/firstmate",
-      "public_pane_numbers": {
-        "50": 8
-      },
-      "next_public_pane_number": 10,
-      "public_tab_numbers": [
-        1
-      ],
-      "next_public_tab_number": 5,
-      "tabs": [
-        {
-          "custom_name": null,
-          "layout": {
-            "Pane": 50
-          },
-          "panes": {
-            "50": {
+            "3": {
               "cwd": "/Users/jay/Documents/personal/code/firstmate"
             }
           },
           "zoomed": false,
-          "focused": 50,
-          "root_pane": 50
+          "focused": 3,
+          "root_pane": 3
+        },
+        {
+          "custom_name": null,
+          "layout": {
+            "Pane": 35
+          },
+          "panes": {
+            "35": {
+              "cwd": "/Users/jay/Documents/personal/code/firstmate/projects/Habit_Tracker"
+            }
+          },
+          "zoomed": false,
+          "focused": 35,
+          "root_pane": 35
         }
       ],
       "active_tab": 0

@@ -51,7 +51,8 @@ esac
 
 eval "$(zoxide init zsh)"
 
-
-
 # Added by cua-driver-rs installer — see https://github.com/trycua/cua
 export PATH="/Users/jay/.local/bin:$PATH"
+
+# Pi
+export PATH="/opt/homebrew/bin:$PATH"

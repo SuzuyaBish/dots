@@ -1,4 +1,4 @@
-theme = Catppuccin Mocha
+theme = Cursor Dark
 
 window-padding-x = 10
 window-padding-y = 10
@@ -9,8 +9,8 @@ window-theme = auto
 macos-titlebar-style = hidden
 macos-window-shadow = true
 
-font-family = "CommitMono Nerd Font"
-font-size = 16
+font-family = "GeistMono NF"
+font-size = 15
 font-style-bold = Bold
 font-thicken = true
 font-thicken-strength = 50
@@ -20,9 +20,11 @@ adjust-underline-thickness = 50%
 
 window-padding-x = 15
 window-padding-y = 12
-background-opacity = 0.80
-background-blur = 100
+background-opacity = 1
+background-blur = 80
 
 cursor-style = block
 cursor-style-blink = true
 cursor-opacity = 0.9
+
+macos-icon = xray

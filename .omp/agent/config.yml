@@ -1,9 +1,11 @@
 modelRoles:
-  default: deepseek/deepseek-flash:max
+  default: anthropic/claude-opus-5-5:medium
+  smol: anthropic/claude-haiku-5-5
+  slow: anthropic/claude-opus-5-5:xhigh
 symbolPreset: nerd
 theme:
-  dark: dark-catppuccin
-setupVersion: 2
+  dark: dark-github
+setupVersion: 3
 defaultThinkingLevel: xhigh
 hideThinkingBlock: true
 composer:
@@ -15,11 +17,14 @@ statusLine:
   separator: powerline-thin
   compactThinkingLevel: false
   sessionAccent: false
+  showHookStatus: true
 display:
   shimmer: classic
   smoothStreaming: true
   showTokenUsage: false
-  hideToolActivity: false
+  subagentLivePreview: false
+  showTurnTime: true
+  toolActivity: detailed
 read:
   renderMarkdown: true
 compaction:
@@ -34,15 +39,17 @@ skills:
   customDirectories:
     - /Users/jay/Documents/personal/code/skills
 todo:
-  reminders: false
-  enabled: false
+  reminders: true
+  enabled: true
 recap:
   enabled: false
-steeringMode: one-at-a-time
+steeringMode: all
 completion:
   notify: "off"
 tui:
-  hyperlinks: "off"
+  hyperlinks: auto
+  tight: false
+  titleSpinner: pulse
 ask:
   notify: "off"
 error:
@@ -51,3 +58,25 @@ debug:
   enabled: false
 lsp:
   enabled: false
+ida:
+  enabled: false
+task:
+  eager: default
+  maxEffort: xhigh
+  maxRecursionDepth: 2
+  agentModelOverrides:
+    task: anthropic/claude-sonnet-5-5:high
+retry:
+  waitForUsageReset: true
+glob:
+  enabled: true
+archive:
+  enabled: false
+vault:
+  enabled: false
+marketplace:
+  autoUpdate: auto
+terminal:
+  showProgress: true
+update:
+  auto: false
